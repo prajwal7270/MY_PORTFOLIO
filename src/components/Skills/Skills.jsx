@@ -1,7 +1,7 @@
 import { useState } from "react";
 import SkillBubble from "./SkillBubble";
 import SkillPopup from "./SkillPopup";
-import skills from "./skillsData";
+import skills from "./skillsData.js";
 
 function Skills() {
   const [selectedSkill, setSelectedSkill] = useState(null);
